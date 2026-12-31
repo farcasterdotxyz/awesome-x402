@@ -46,6 +46,7 @@ x402 is an emerging open standard from the Coinbase ecosystem focused on safer, 
 - [x402-dotnet (Community)](https://github.com/michielpost/x402-dotnet)
 - [MCPay (Build and Monetize MCP servers. SDK, Infrastructure and Examples)](https://github.com/microchipgnu/mcpay)
 - [x402-mcp package (Vercel)](https://github.com/ethanniser/x402-mcp)
+- [Sato Agent local x402 examples](https://github.com/satohubai/sato-agent/blob/v0.8.0/test/practice.test.js) - Tests for an HTTP 402 seller and a USDC buyer on Base and Solana using simulated payments on loopback.
 
 
 ### Standards and EIPs
